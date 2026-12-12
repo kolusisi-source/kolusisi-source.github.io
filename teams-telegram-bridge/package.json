@@ -1,0 +1,14 @@
+{
+  "name": "teams-telegram-bridge",
+  "version": "1.0.0",
+  "description": "Two-way message bridge between Microsoft Teams channels and Telegram chats",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test"
+  }
+}
